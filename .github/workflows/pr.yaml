@@ -34,4 +34,4 @@ jobs:
     with:
       java-version: ${{ matrix.java }}
       ranger-service: ${{ matrix.service }}
-      ranger-version: 2.6.0 # TODO set by branch name
+      ranger-version: 2.7.0 # TODO set by branch name
